@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain_community 
+sentence_transformers
+langchain-groq
+chromadb 
+tavily-python
+python-dotenv
+google-search-results
+IPython
+ddgs
